@@ -1,0 +1,73 @@
+TABLE OF CONTENTS
+
+DECLARATION	1
+ACKNOWLEDGEMENT	1
+ABSTRACT	1
+TABLE OF CONTENTS	1
+LIST OF FIGURES	1
+LIST OF TABLES	1
+LIST OF ABBREVIATIONS	1
+CHAPTER 1: INTRODUCTION	1
+1.1 Background and Motivation	1
+1.2 Problem Statement	1
+1.3 Objectives	1
+1.4 Scope of the Project	1
+1.5 Significance of the Project	1
+1.6 Organisation of the Report	1
+CHAPTER 2: LITERATURE REVIEW	1
+2.1 Introduction	1
+2.2 Recipe Recommendation Systems	1
+2.3 Ingredient Recognition and Computer Vision	1
+2.4 Existing Recipe Applications	1
+2.5 Web Application Frameworks	1
+2.6 Backend-as-a-Service: Firebase	1
+2.7 UI Component Libraries	1
+2.8 Summary	1
+CHAPTER 3: SYSTEM DESIGN AND ARCHITECTURE	1
+3.1 Overview	1
+3.2 System Architecture	1
+3.3 Technology Stack	1
+3.4 Data Model Design	1
+3.5 Component Architecture	1
+3.6 Service Layer Design	1
+3.7 State Management	1
+3.8 User Interaction Flow	1
+3.9 Security Design	1
+3.10 Responsive Design Strategy	1
+CHAPTER 4: IMPLEMENTATION	1
+4.1 Development Environment Setup	1
+4.2 Project Structure	1
+4.3 Firebase Initialisation (src/lib/firebase.ts)	1
+4.4 Recipe Service (src/lib/recipe.ts)	1
+4.5 Ingredient Detection Module (src/lib/ingredientDetection.ts)	1
+4.6 IngredientUpload Component	1
+4.7 RecipeResults Component	1
+4.8 RecipeCard Component	1
+4.9 Environment Configuration	1
+4.10 Build and Deployment	1
+CHAPTER 5: TESTING AND RESULTS	1
+5.1 Testing Strategy	1
+5.2 Unit Testing	1
+5.3 Integration Testing	1
+5.4 System Testing	1
+5.5 User Acceptance Testing	1
+5.6 Performance Testing	1
+5.7 Security Testing	1
+CHAPTER 6: CONCLUSION AND FUTURE WORK	1
+6.1 Conclusion	1
+6.2 Future Work	1
+6.2.1 Real Computer Vision-Based Ingredient Detection	1
+6.2.2 Firebase Authentication and User Profiles	1
+6.2.3 Recipe Creation and Community Features	1
+6.2.4 Nutritional Analysis Integration	1
+6.2.5 Progressive Web Application (PWA) Features	1
+6.2.6 Machine Learning-Powered Recipe Ranking	1
+6.3 Lessons Learned	1
+REFERENCES	1
+APPENDIX A: FIREBASE INITIALISATION MODULE	1
+APPENDIX B: RECIPE SERVICE MODULE	1
+APPENDIX C: INGREDIENT DETECTION MODULE	1
+APPENDIX D: FIRESTORE SECURITY RULES (PRODUCTION)	1
+APPENDIX E: SAMPLE FIRESTORE RECIPE DOCUMENTS	1
+APPENDIX F: ENVIRONMENT VARIABLE TEMPLATE	1
+
